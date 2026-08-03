@@ -1,0 +1,1 @@
+class ValorInvalidoException extends Exception{ValorInvalidoException(String m){super(m);}} public class Ejercicio15 { public static void main(String[] args){try{throw new ValorInvalidoException("Valor personalizado inválido.");}catch(ValorInvalidoException e){System.out.println(e.getMessage());}}}

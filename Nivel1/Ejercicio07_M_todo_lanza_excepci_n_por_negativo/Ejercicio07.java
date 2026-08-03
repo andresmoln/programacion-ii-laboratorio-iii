@@ -1,0 +1,1 @@
+public class Ejercicio07 { static void validar(int n){if(n<0) throw new IllegalArgumentException("Número negativo no permitido.");} public static void main(String[] args){try{validar(-3);}catch(IllegalArgumentException e){System.out.println(e.getMessage());}}}

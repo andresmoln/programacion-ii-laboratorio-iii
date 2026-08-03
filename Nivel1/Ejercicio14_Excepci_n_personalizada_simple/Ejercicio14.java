@@ -1,0 +1,1 @@
+class DatoInvalidoException extends Exception{DatoInvalidoException(String m){super(m);}} public class Ejercicio14 { public static void main(String[] args){System.out.println("Excepción personalizada DatoInvalidoException creada correctamente.");}}

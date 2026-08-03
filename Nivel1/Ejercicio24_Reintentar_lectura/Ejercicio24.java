@@ -1,0 +1,1 @@
+import java.util.*; public class Ejercicio24 { public static void main(String[] args){Scanner sc=new Scanner(System.in); int n=0; boolean ok=false; while(!ok){try{System.out.print("Ingrese un entero: "); n=Integer.parseInt(sc.nextLine()); ok=true;}catch(Exception e){System.out.println("Dato incorrecto, intente nuevamente.");}} System.out.println("Valor aceptado: "+n);}}

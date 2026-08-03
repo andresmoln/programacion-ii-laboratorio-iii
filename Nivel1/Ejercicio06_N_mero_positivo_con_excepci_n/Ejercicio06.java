@@ -1,0 +1,1 @@
+import java.util.*; public class Ejercicio06 { public static void main(String[] args){Scanner sc=new Scanner(System.in); try{System.out.print("Número: "); int n=sc.nextInt(); if(n<=0) throw new IllegalArgumentException("El número debe ser positivo."); System.out.println("Número positivo válido: "+n);}catch(Exception e){System.out.println("Error: "+e.getMessage());}}}

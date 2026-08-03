@@ -1,0 +1,1 @@
+public class Ejercicio09 { public static void main(String[] args){int edad=-1; try{if(edad<0) throw new IllegalArgumentException("La edad no puede ser negativa.");}catch(IllegalArgumentException e){System.out.println(e.getMessage());}}}

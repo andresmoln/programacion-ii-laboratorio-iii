@@ -1,0 +1,1 @@
+public class Ejercicio20 { public static void main(String[] args){try{boolean error=true; if(error) throw new Exception("Error simulado y controlado.");}catch(Exception e){System.out.println(e.getMessage());}}}

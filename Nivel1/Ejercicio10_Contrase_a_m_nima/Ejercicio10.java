@@ -1,0 +1,1 @@
+public class Ejercicio10 { public static void main(String[] args){String clave="abc"; try{if(clave.length()<8) throw new Exception("La contraseña debe tener al menos 8 caracteres."); System.out.println("Contraseña válida.");}catch(Exception e){System.out.println(e.getMessage());}}}

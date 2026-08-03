@@ -1,0 +1,1 @@
+public class Ejercicio19 { public static void main(String[] args){int n=80; try{if(n<=100) throw new IllegalArgumentException("El número debe ser mayor a 100.");}catch(Exception e){System.out.println(e.getMessage());}}}

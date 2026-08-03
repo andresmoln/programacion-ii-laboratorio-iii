@@ -1,0 +1,1 @@
+public class Ejercicio04 { public static void main(String[] args){try{throw new Exception("Ocurrió un error controlado por el programa.");}catch(Exception e){System.out.println(e.getMessage());}}}

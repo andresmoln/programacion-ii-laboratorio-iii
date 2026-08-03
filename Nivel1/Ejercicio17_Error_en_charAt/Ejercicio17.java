@@ -1,0 +1,1 @@
+public class Ejercicio17 { public static void main(String[] args){String p="Java"; try{System.out.println(p.charAt(10));}catch(StringIndexOutOfBoundsException e){System.out.println("Posición inexistente en el texto.");}}}

@@ -1,0 +1,1 @@
+public class Ejercicio01 { public static void main(String[] args){ try{int r=10/0; System.out.println(r);}catch(ArithmeticException e){System.out.println("Error: no se puede dividir entre cero.");}}}

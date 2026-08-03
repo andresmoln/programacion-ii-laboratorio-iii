@@ -1,0 +1,1 @@
+import java.util.*; public class Ejercicio02 { public static void main(String[] args){Scanner sc=new Scanner(System.in); try{System.out.print("Ingrese un número: "); int n=sc.nextInt(); System.out.println("Número válido: "+n);}catch(InputMismatchException e){System.out.println("Error: debe ingresar un número entero.");}}}

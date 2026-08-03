@@ -1,0 +1,1 @@
+public class Ejercicio03 { public static void main(String[] args){String t="abc"; try{int n=Integer.parseInt(t); System.out.println(n);}catch(NumberFormatException e){System.out.println("No fue posible convertir el texto a número.");}}}

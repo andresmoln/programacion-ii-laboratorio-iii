@@ -1,0 +1,1 @@
+public class Ejercicio16 { public static void main(String[] args){String texto=""; try{if(texto.trim().isEmpty()) throw new IllegalArgumentException("El texto no puede estar vacío.");}catch(Exception e){System.out.println(e.getMessage());}}}

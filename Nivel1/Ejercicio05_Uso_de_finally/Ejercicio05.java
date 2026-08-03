@@ -1,0 +1,1 @@
+public class Ejercicio05 { public static void main(String[] args){try{System.out.println("Ejecutando operación...");}finally{System.out.println("Proceso finalizado desde finally.");}}}

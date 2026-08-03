@@ -1,0 +1,1 @@
+import java.util.*; public class Ejercicio23 { public static void main(String[] args){Scanner sc=new Scanner(System.in); try{System.out.print("Edad: "); int edad=Integer.parseInt(sc.nextLine()); System.out.println("Edad registrada: "+edad);}catch(NumberFormatException e){System.out.println("Entrada inválida.");}}}

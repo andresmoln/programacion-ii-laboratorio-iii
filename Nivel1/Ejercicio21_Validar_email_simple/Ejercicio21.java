@@ -1,0 +1,1 @@
+public class Ejercicio21 { static void validarEmail(String e)throws Exception{if(!e.contains("@")||!e.contains(".")) throw new Exception("Correo electrónico inválido.");} public static void main(String[] args){try{validarEmail("usuario@correo.com"); System.out.println("Correo válido.");}catch(Exception e){System.out.println(e.getMessage());}}}

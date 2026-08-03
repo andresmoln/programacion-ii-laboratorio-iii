@@ -1,0 +1,1 @@
+public class Ejercicio08 { static void dividir(int a,int b){try{System.out.println("Resultado: "+(a/b));}catch(ArithmeticException e){System.out.println("División inválida.");}} public static void main(String[] args){dividir(8,0);}}

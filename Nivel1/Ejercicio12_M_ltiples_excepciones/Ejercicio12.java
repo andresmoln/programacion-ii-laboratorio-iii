@@ -1,0 +1,1 @@
+public class Ejercicio12 { public static void main(String[] args){try{String x=null; System.out.println(x.length()); int y=5/0;}catch(NullPointerException|ArithmeticException e){System.out.println("Error controlado: "+e.getClass().getSimpleName());}}}

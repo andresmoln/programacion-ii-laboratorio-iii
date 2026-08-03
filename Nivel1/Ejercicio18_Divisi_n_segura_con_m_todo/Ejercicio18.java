@@ -1,0 +1,1 @@
+public class Ejercicio18 { static double dividir(double a,double b){if(b==0) throw new ArithmeticException("Divisor igual a cero."); return a/b;} public static void main(String[] args){try{System.out.println(dividir(12,0));}catch(Exception e){System.out.println(e.getMessage());}}}

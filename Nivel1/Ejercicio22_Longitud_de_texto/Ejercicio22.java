@@ -1,0 +1,1 @@
+public class Ejercicio22 { public static void main(String[] args){String t="Hola"; try{if(t.length()<5) throw new Exception("El texto debe contener al menos 5 caracteres.");}catch(Exception e){System.out.println(e.getMessage());}}}
