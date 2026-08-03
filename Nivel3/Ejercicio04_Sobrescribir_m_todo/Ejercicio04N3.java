@@ -1,0 +1,1 @@
+class Animal{void sonido(){System.out.println("Sonido genérico");}} class Perro extends Animal{@Override void sonido(){System.out.println("Guau");}} public class Ejercicio04N3{public static void main(String[]a){new Perro().sonido();}}

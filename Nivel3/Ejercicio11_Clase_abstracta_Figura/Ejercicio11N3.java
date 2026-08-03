@@ -1,0 +1,1 @@
+abstract class Figura{abstract double area();} public class Ejercicio11N3{public static void main(String[]a){System.out.println("Clase abstracta Figura creada.");}}

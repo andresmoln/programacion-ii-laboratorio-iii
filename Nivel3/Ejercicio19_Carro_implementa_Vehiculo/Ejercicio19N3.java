@@ -1,0 +1,1 @@
+interface Vehiculo{void conducir();} class Carro implements Vehiculo{public void conducir(){System.out.println("El carro está en marcha");}} public class Ejercicio19N3{public static void main(String[]a){new Carro().conducir();}}

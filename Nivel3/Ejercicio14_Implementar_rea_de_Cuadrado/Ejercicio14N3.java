@@ -1,0 +1,1 @@
+abstract class Figura{abstract double area();} class Cuadrado extends Figura{double l=6;double area(){return l*l;}} public class Ejercicio14N3{public static void main(String[]a){System.out.println(new Cuadrado().area());}}

@@ -1,0 +1,1 @@
+import java.util.*; class Animal{void sonido(){System.out.println("Sonido");}} class Perro extends Animal{void sonido(){System.out.println("Guau");}} class Gato extends Animal{void sonido(){System.out.println("Miau");}} public class Ejercicio09N3{public static void main(String[]a){for(Animal x:Arrays.asList(new Perro(),new Gato()))x.sonido();}}

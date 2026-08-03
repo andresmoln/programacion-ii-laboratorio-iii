@@ -1,0 +1,1 @@
+import java.util.*; class Animal{String nombre;Animal(String n){nombre=n;}} public class Ejercicio08N3{public static void main(String[]a){List<Animal> l=Arrays.asList(new Animal("Perro"),new Animal("Gato"));for(Animal x:l)System.out.println(x.nombre);}}

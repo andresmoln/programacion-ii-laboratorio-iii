@@ -1,0 +1,1 @@
+class Animal{void sonido(){}} class Perro extends Animal{void sonido(){System.out.println("Guau");}} class Gato extends Animal{void sonido(){System.out.println("Miau");}} public class Ejercicio10N3{public static void main(String[]a){Animal a1=new Perro(),a2=new Gato();a1.sonido();a2.sonido();}}

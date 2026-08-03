@@ -1,0 +1,1 @@
+class Animal{} class Perro extends Animal{} public class Ejercicio02N3{public static void main(String[]a){Perro p=new Perro();System.out.println("Perro es instancia de Animal: "+(p instanceof Animal));}}

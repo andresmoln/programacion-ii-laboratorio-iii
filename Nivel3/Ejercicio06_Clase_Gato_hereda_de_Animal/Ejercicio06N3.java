@@ -1,0 +1,1 @@
+class Animal{} class Gato extends Animal{} public class Ejercicio06N3{public static void main(String[]a){System.out.println(new Gato() instanceof Animal);}}

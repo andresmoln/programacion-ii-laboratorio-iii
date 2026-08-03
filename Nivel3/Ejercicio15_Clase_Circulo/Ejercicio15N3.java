@@ -1,0 +1,1 @@
+abstract class Figura{abstract double area();} class Circulo extends Figura{double r;Circulo(double r){this.r=r;}double area(){return Math.PI*r*r;}} public class Ejercicio15N3{public static void main(String[]a){System.out.printf("Área: %.2f%n",new Circulo(3).area());}}

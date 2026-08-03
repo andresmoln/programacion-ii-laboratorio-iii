@@ -1,0 +1,1 @@
+class Animal{void mover(){System.out.println("Animal en movimiento");}} class Perro extends Animal{} public class Ejercicio05N3{public static void main(String[]a){Perro p=new Perro();p.mover();}}

@@ -1,0 +1,1 @@
+interface Vehiculo{void conducir();} public class Ejercicio18N3{public static void main(String[]a){System.out.println("Interfaz Vehiculo creada.");}}

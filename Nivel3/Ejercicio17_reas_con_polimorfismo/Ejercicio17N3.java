@@ -1,0 +1,1 @@
+import java.util.*; abstract class Figura{abstract double area();} class Cuadrado extends Figura{double area(){return 16;}} class Circulo extends Figura{double area(){return Math.PI*9;}} public class Ejercicio17N3{public static void main(String[]a){for(Figura f:Arrays.asList(new Cuadrado(),new Circulo()))System.out.printf("Área: %.2f%n",f.area());}}

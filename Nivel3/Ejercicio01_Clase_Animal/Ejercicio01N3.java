@@ -1,0 +1,1 @@
+class Animal{void sonido(){System.out.println("Sonido de animal");}} public class Ejercicio01N3{public static void main(String[]a){new Animal().sonido();}}
