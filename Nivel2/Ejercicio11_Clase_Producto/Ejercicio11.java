@@ -1,0 +1,1 @@
+class Producto{String nombre;} public class Ejercicio11{public static void main(String[]a){Producto p=new Producto();p.nombre="Laptop";System.out.println(p.nombre);}}

@@ -1,0 +1,1 @@
+class Empleado{private double salario;void setSalario(double s){salario=s;}double getSalario(){return salario;}} public class Ejercicio22{public static void main(String[]a){Empleado e=new Empleado();e.setSalario(5000);System.out.println("Q"+e.getSalario());}}

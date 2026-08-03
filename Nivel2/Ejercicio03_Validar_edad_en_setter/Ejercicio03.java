@@ -1,0 +1,1 @@
+class Persona{private int edad; public void setEdad(int e){if(e<0)throw new IllegalArgumentException("Edad inválida");edad=e;} public int getEdad(){return edad;}} public class Ejercicio03{public static void main(String[]a){Persona p=new Persona();try{p.setEdad(-2);}catch(Exception e){System.out.println(e.getMessage());}}}

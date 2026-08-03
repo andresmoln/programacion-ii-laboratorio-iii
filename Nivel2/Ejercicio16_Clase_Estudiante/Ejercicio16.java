@@ -1,0 +1,1 @@
+class Estudiante{String nombre;} public class Ejercicio16{public static void main(String[]a){Estudiante e=new Estudiante();e.nombre="Andres";System.out.println(e.nombre);}}

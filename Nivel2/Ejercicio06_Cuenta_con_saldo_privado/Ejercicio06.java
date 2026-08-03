@@ -1,0 +1,1 @@
+class Cuenta{private double saldo=500;} public class Ejercicio06{public static void main(String[]a){System.out.println("Cuenta creada con saldo privado.");}}

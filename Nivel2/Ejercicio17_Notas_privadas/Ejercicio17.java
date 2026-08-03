@@ -1,0 +1,1 @@
+class Estudiante{private double[] notas={80,90,75};int cantidad(){return notas.length;}} public class Ejercicio17{public static void main(String[]a){System.out.println("Notas almacenadas: "+new Estudiante().cantidad());}}

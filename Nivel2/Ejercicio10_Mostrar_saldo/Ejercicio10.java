@@ -1,0 +1,1 @@
+class Cuenta{private double saldo=750;void mostrarSaldo(){System.out.println("Saldo disponible: Q"+saldo);}} public class Ejercicio10{public static void main(String[]a){new Cuenta().mostrarSaldo();}}

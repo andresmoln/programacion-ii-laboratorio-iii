@@ -1,0 +1,1 @@
+class Estudiante{private double[] notas={80,90,70};double promedio(){double s=0;for(double n:notas)s+=n;return s/notas.length;}} public class Ejercicio18{public static void main(String[]a){System.out.println("Promedio: "+new Estudiante().promedio());}}

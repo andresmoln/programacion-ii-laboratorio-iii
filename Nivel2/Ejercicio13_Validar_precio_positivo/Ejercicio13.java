@@ -1,0 +1,1 @@
+class Producto{private double precio;void setPrecio(double p){if(p<=0)throw new IllegalArgumentException("Precio inválido");precio=p;}} public class Ejercicio13{public static void main(String[]a){try{new Producto().setPrecio(-10);}catch(Exception e){System.out.println(e.getMessage());}}}

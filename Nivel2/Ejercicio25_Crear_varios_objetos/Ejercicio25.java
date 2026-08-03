@@ -1,0 +1,1 @@
+class Persona{String nombre;Persona(String n){nombre=n;}} public class Ejercicio25{public static void main(String[]a){Persona[] p={new Persona("Ana"),new Persona("Luis"),new Persona("Andres")};for(Persona x:p)System.out.println(x.nombre);}}

@@ -1,0 +1,1 @@
+class Persona{private String nombre; public void setNombre(String n){nombre=n;} public String getNombre(){return nombre;}} public class Ejercicio02{public static void main(String[]a){Persona p=new Persona();p.setNombre("Andres");System.out.println(p.getNombre());}}

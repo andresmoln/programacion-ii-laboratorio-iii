@@ -1,0 +1,1 @@
+import java.util.*; class Producto{String nombre;Producto(String n){nombre=n;}} public class Ejercicio15{public static void main(String[]a){List<Producto> l=Arrays.asList(new Producto("Mouse"),new Producto("Monitor"),new Producto("Laptop"));for(Producto p:l)System.out.println(p.nombre);}}

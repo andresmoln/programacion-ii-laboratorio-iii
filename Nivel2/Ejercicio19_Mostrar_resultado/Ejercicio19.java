@@ -1,0 +1,1 @@
+class Estudiante{double promedio=85;void mostrar(){System.out.println("Promedio: "+promedio+" - Aprobado");}} public class Ejercicio19{public static void main(String[]a){new Estudiante().mostrar();}}

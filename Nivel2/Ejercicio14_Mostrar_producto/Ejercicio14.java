@@ -1,0 +1,1 @@
+class Producto{private String nombre;private double precio;Producto(String n,double p){nombre=n;precio=p;}void mostrar(){System.out.println(nombre+" - Q"+precio);}} public class Ejercicio14{public static void main(String[]a){new Producto("Teclado",250).mostrar();}}

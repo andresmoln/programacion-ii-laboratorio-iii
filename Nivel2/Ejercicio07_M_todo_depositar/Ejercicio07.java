@@ -1,0 +1,1 @@
+class Cuenta{private double saldo;void depositar(double m){saldo+=m;}double getSaldo(){return saldo;}} public class Ejercicio07{public static void main(String[]a){Cuenta c=new Cuenta();c.depositar(300);System.out.println("Saldo: Q"+c.getSaldo());}}

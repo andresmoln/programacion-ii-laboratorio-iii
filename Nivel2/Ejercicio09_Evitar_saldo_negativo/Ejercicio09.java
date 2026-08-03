@@ -1,0 +1,1 @@
+class Cuenta{private double saldo=100;void retirar(double m){if(m>saldo)throw new IllegalArgumentException("No se permite saldo negativo");saldo-=m;}} public class Ejercicio09{public static void main(String[]a){try{new Cuenta().retirar(200);}catch(Exception e){System.out.println(e.getMessage());}}}

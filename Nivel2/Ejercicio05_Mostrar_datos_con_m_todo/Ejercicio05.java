@@ -1,0 +1,1 @@
+class Persona{private String nombre;private int edad;Persona(String n,int e){nombre=n;edad=e;}void mostrar(){System.out.println("Nombre: "+nombre+", edad: "+edad);}} public class Ejercicio05{public static void main(String[]a){new Persona("Andres",21).mostrar();}}

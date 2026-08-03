@@ -1,0 +1,1 @@
+class Persona{private String nombre; private int edad;} public class Ejercicio01{public static void main(String[]a){System.out.println("Clase Persona creada con atributos privados.");}}

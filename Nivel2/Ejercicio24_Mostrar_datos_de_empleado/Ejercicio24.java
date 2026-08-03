@@ -1,0 +1,1 @@
+class Empleado{private String nombre;private double salario;Empleado(String n,double s){nombre=n;salario=s;}void mostrar(){System.out.println(nombre+" - Q"+salario);}} public class Ejercicio24{public static void main(String[]a){new Empleado("Ana",6200).mostrar();}}

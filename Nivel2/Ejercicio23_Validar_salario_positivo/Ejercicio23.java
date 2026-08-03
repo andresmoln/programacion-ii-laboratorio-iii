@@ -1,0 +1,1 @@
+class Empleado{private double salario;void setSalario(double s){if(s<=0)throw new IllegalArgumentException("Salario debe ser positivo");salario=s;}} public class Ejercicio23{public static void main(String[]a){try{new Empleado().setSalario(0);}catch(Exception e){System.out.println(e.getMessage());}}}

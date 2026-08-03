@@ -1,0 +1,1 @@
+class Estudiante{void agregarNota(double n){if(n<0||n>100)throw new IllegalArgumentException("Nota fuera del rango 0-100");}} public class Ejercicio20{public static void main(String[]a){try{new Estudiante().agregarNota(120);}catch(Exception e){System.out.println(e.getMessage());}}}

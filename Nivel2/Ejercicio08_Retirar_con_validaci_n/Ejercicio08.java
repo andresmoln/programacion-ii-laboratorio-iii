@@ -1,0 +1,1 @@
+class Cuenta{private double saldo=500;void retirar(double m){if(m>saldo)throw new IllegalArgumentException("Fondos insuficientes");saldo-=m;}double getSaldo(){return saldo;}} public class Ejercicio08{public static void main(String[]a){Cuenta c=new Cuenta();c.retirar(200);System.out.println("Saldo: Q"+c.getSaldo());}}

@@ -1,0 +1,1 @@
+class Producto{private double precio;void setPrecio(double p){precio=p;}double getPrecio(){return precio;}} public class Ejercicio12{public static void main(String[]a){Producto p=new Producto();p.setPrecio(150);System.out.println(p.getPrecio());}}
